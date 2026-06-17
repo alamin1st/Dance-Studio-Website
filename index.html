@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Singha Won Dance Studio</title>
+<meta name="description" content="Salsa, Bachata, Argentine Tango, Ballet & Pole at Singha Won — a premium world dance studio for every age and level." />
+<meta property="og:title" content="Singha Won Dance Studio" />
+<meta property="og:description" content="Premium world dance classes — Salsa, Bachata, Tango, Ballet, Pole." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          background: '#1C1C1C',
+          foreground: '#F8F5F0',
+          card: '#262625',
+          'card-foreground': '#F8F5F0',
+          border: '#3a3a39',
+          muted: '#2c2c2b',
+          'muted-foreground': '#A8A29A',
+          primary: '#FF6FB1',
+          'primary-foreground': '#1C1C1C',
+          pink: '#FF6FB1',
+          'pink-soft': '#FF9AD5',
+          gold: '#D4AF37',
+          'gold-foreground': '#1C1C1C',
+          ivory: '#F8F5F0',
+        },
+        fontFamily: {
+          display: ['"Playfair Display"', 'serif'],
+          'serif-accent': ['"Instrument Serif"', 'serif'],
+          sans: ['Montserrat', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    background: #1C1C1C;
+    color: #F8F5F0;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: 'Playfair Display', serif; letter-spacing: -0.02em; }
+  ::selection { background: #FF6FB1; color: #1C1C1C; }
+
+  .font-display { font-family: 'Playfair Display', serif; }
+  .font-serif-accent { font-family: 'Instrument Serif', serif; }
+
+  .text-gradient-pink {
+    background: linear-gradient(135deg, #FF6FB1, #FF9AD5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #EBC75A, #B8932E);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .bg-gradient-pink { background: linear-gradient(135deg, #FF6FB1, #FF9AD5); }
+  .bg-gradient-gold-pink { background: linear-gradient(135deg, #D4AF37, #FF6FB1); }
+  .shadow-pink { box-shadow: 0 20px 60px -20px rgba(255, 111, 177, 0.55); }
+  .shadow-gold { box-shadow: 0 18px 50px -22px rgba(212, 175, 55, 0.55); }
+  .shadow-elevated { box-shadow: 0 30px 80px -30px rgba(0,0,0,0.8); }
+  .hairline-gold {
+    background-image: linear-gradient(90deg, transparent, rgba(212,175,55,0.6), transparent);
+    height: 1px;
+  }
+  .ticker-mask {
+    mask-image: linear-gradient(90deg, transparent, black 10%, black 90%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, black 10%, black 90%, transparent);
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  .animate-marquee { animation: marquee 40s linear infinite; }
+</style>
+</head>
+<body class="bg-background text-foreground">
+
+  <!-- NAV -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-border/40 bg-background/70 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="#top" class="flex items-center gap-2">
+        <span class="font-display text-xl tracking-tight">Singha<span class="text-gradient-pink">Won</span></span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm text-muted-foreground md:flex">
+        <a href="#classes" class="transition hover:text-foreground">Classes</a>
+        <a href="#schedule" class="transition hover:text-foreground">Schedule</a>
+        <a href="#royalty" class="transition hover:text-foreground">Dance Royalty</a>
+        <a href="#events" class="transition hover:text-foreground">Events</a>
+        <a href="#contact" class="transition hover:text-foreground">Contact</a>
+      </nav>
+      <a href="#contact" class="rounded-full bg-gradient-pink px-5 py-2 text-sm font-medium text-primary-foreground shadow-pink transition hover:opacity-90">Book a Trial</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="relative isolate overflow-hidden pt-24">
+    <div class="absolute inset-0 -z-10">
+      <img src="assets/hero-dance.jpg" alt="" width="1920" height="1080" class="h-full w-full object-cover opacity-50" />
+      <div class="absolute inset-0" style="background:linear-gradient(to bottom,#1C1C1C, rgba(28,28,28,0.3), #1C1C1C);"></div>
+      <div class="absolute -left-32 top-1/3 h-96 w-96 rounded-full" style="background:rgba(255,111,177,0.3); filter:blur(120px);"></div>
+      <div class="absolute -right-32 bottom-0 h-96 w-96 rounded-full" style="background:rgba(212,175,55,0.2); filter:blur(120px);"></div>
+    </div>
+
+    <div class="mx-auto grid max-w-7xl gap-12 px-4 pb-28 pt-16 sm:px-6 md:pb-36 md:pt-24 lg:grid-cols-[1.1fr_0.9fr]">
+      <div class="flex flex-col justify-center">
+        <div class="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-gold/40 bg-card/50 px-3 py-1 text-xs uppercase tracking-[0.2em] text-gold backdrop-blur">
+          <span class="h-1 w-1 rounded-full bg-gold"></span> A World Dance Studio · Since 2006
+        </div>
+        <h1 class="font-display text-5xl leading-[1.02] sm:text-6xl md:text-7xl">
+          Where the world<br />
+          <span class="text-gradient-pink">comes to dance.</span>
+        </h1>
+        <p class="mt-6 max-w-xl text-base text-muted-foreground sm:text-lg">
+          From the embrace of Argentine Tango to the spin of Salsa, the grace of Ballet to the fire of Pole — discover your dance at Singapore's most loved studio for nearly two decades.
+        </p>
+
+        <div class="mt-10 flex flex-wrap items-center gap-4">
+          <a href="#classes" class="rounded-full bg-gradient-pink px-7 py-3 text-sm font-medium text-primary-foreground shadow-pink transition hover:-translate-y-px">Explore Classes</a>
+          <a href="#royalty" class="group inline-flex items-center gap-2 rounded-full border border-gold/60 px-7 py-3 text-sm font-medium text-gold transition hover:bg-gold hover:text-gold-foreground">
+            <span class="font-serif-accent italic">Join</span> Dance Royalty
+            <span class="transition group-hover:translate-x-0.5">→</span>
+          </a>
+        </div>
+
+        <dl class="mt-14 grid max-w-md grid-cols-3 gap-6">
+          <div>
+            <dt class="font-display text-3xl text-gradient-gold">18+</dt>
+            <dd class="mt-1 text-xs uppercase tracking-widest text-muted-foreground">Years dancing</dd>
+          </div>
+          <div>
+            <dt class="font-display text-3xl text-gradient-gold">5</dt>
+            <dd class="mt-1 text-xs uppercase tracking-widest text-muted-foreground">World styles</dd>
+          </div>
+          <div>
+            <dt class="font-display text-3xl text-gradient-gold">10k+</dt>
+            <dd class="mt-1 text-xs uppercase tracking-widest text-muted-foreground">Students</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="relative hidden lg:block">
+        <div class="absolute right-0 top-8 h-[520px] w-[380px] overflow-hidden rounded-3xl border border-border shadow-elevated">
+          <img src="assets/hero-dance.jpg" alt="Tango couple in motion" width="760" height="1040" class="h-full w-full object-cover" />
+          <div class="absolute inset-x-0 bottom-0 p-6" style="background:linear-gradient(to top, rgba(28,28,28,0.95), transparent);">
+            <p class="font-serif-accent text-2xl italic text-ivory">"To dance is to be out of yourself."</p>
+            <p class="mt-2 text-xs uppercase tracking-[0.2em] text-gold">— Agnes de Mille</p>
+          </div>
+        </div>
+        <div class="absolute -left-4 top-48 w-56 rounded-2xl border border-gold/40 bg-card/80 p-5 backdrop-blur shadow-gold">
+          <p class="text-[10px] uppercase tracking-[0.25em] text-gold">Now Open</p>
+          <p class="mt-2 font-display text-xl">Beginner Cycles</p>
+          <p class="mt-1 text-xs text-muted-foreground">New 6-week intakes every month across all five styles.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ticker -->
+    <div class="border-y border-border/40 bg-card/30 py-5">
+      <div class="ticker-mask overflow-hidden">
+        <div class="animate-marquee flex w-max gap-12 whitespace-nowrap font-display text-2xl text-muted-foreground sm:text-3xl">
+          <div class="flex items-center gap-12">
+            <span class="flex items-center gap-12"><span>Salsa</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Bachata</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Argentine Tango</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Ballet</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Pole Dance</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Kizomba</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Cha-Cha</span><span class="text-gold">✦</span></span>
+          </div>
+          <div class="flex items-center gap-12">
+            <span class="flex items-center gap-12"><span>Salsa</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Bachata</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Argentine Tango</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Ballet</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Pole Dance</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Kizomba</span><span class="text-gold">✦</span></span>
+            <span class="flex items-center gap-12"><span>Cha-Cha</span><span class="text-gold">✦</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASSES -->
+  <section id="classes" class="mx-auto max-w-7xl px-4 py-24 sm:px-6 md:py-32">
+    <div class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-gold">Our Programs</p>
+        <h2 class="mt-3 font-display text-4xl sm:text-5xl md:text-6xl">
+          Five worlds.<br />
+          <span class="text-gradient-pink">One floor.</span>
+        </h2>
+      </div>
+      <p class="max-w-md text-muted-foreground">
+        Every style is taught by certified instructors with international stage experience. Group classes, privates, and intensive workshops — all under one roof.
+      </p>
+    </div>
+
+    <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <article class="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:border-pink/50 lg:row-span-2 lg:col-span-1">
+        <div class="relative overflow-hidden aspect-[3/5]">
+          <img src="assets/class-salsa.jpg" alt="Salsa" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0" style="background:linear-gradient(to top, #1C1C1C, rgba(28,28,28,0.4), transparent);"></div>
+          <div class="absolute left-5 top-5 rounded-full border border-gold/50 bg-background/50 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-gold backdrop-blur">Cuban · LA · On2</div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <h3 class="font-display text-3xl">Salsa</h3>
+            <p class="mt-2 text-sm text-muted-foreground">High-energy partnerwork. Find your rhythm in eight counts.</p>
+            <a href="#schedule" class="mt-4 inline-flex items-center gap-1 text-xs uppercase tracking-[0.2em] text-pink transition group-hover:gap-2">See Schedule →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:border-pink/50">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/class-bachata.jpg" alt="Bachata" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0" style="background:linear-gradient(to top, #1C1C1C, rgba(28,28,28,0.4), transparent);"></div>
+          <div class="absolute left-5 top-5 rounded-full border border-gold/50 bg-background/50 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-gold backdrop-blur">Sensual · Modern</div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <h3 class="font-display text-3xl">Bachata</h3>
+            <p class="mt-2 text-sm text-muted-foreground">Soft hips, soulful music, deep connection — the dance of feeling.</p>
+            <a href="#schedule" class="mt-4 inline-flex items-center gap-1 text-xs uppercase tracking-[0.2em] text-pink transition group-hover:gap-2">See Schedule →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:border-pink/50">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/hero-dance.jpg" alt="Argentine Tango" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0" style="background:linear-gradient(to top, #1C1C1C, rgba(28,28,28,0.4), transparent);"></div>
+          <div class="absolute left-5 top-5 rounded-full border border-gold/50 bg-background/50 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-gold backdrop-blur">Salon · Milonguero</div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <h3 class="font-display text-3xl">Argentine Tango</h3>
+            <p class="mt-2 text-sm text-muted-foreground">An embrace, a walk, a conversation. Buenos Aires in Singapore.</p>
+            <a href="#schedule" class="mt-4 inline-flex items-center gap-1 text-xs uppercase tracking-[0.2em] text-pink transition group-hover:gap-2">See Schedule →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:border-pink/50">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/class-ballet.jpg" alt="Ballet" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0" style="background:linear-gradient(to top, #1C1C1C, rgba(28,28,28,0.4), transparent);"></div>
+          <div class="absolute left-5 top-5 rounded-full border border-gold/50 bg-background/50 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-gold backdrop-blur">Classical · Adult</div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <h3 class="font-display text-3xl">Ballet</h3>
+            <p class="mt-2 text-sm text-muted-foreground">Posture, line, and grace. From your first plié to pointe.</p>
+            <a href="#schedule" class="mt-4 inline-flex items-center gap-1 text-xs uppercase tracking-[0.2em] text-pink transition group-hover:gap-2">See Schedule →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="group relative overflow-hidden rounded-3xl border border-border bg-card transition hover:border-pink/50">
+        <div class="relative overflow-hidden aspect-[4/5]">
+          <img src="assets/class-pole.jpg" alt="Pole Dance" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0" style="background:linear-gradient(to top, #1C1C1C, rgba(28,28,28,0.4), transparent);"></div>
+          <div class="absolute left-5 top-5 rounded-full border border-gold/50 bg-background/50 px-3 py-1 text-[10px] uppercase tracking-[0.2em] text-gold backdrop-blur">Fitness · Artistic</div>
+          <div class="absolute inset-x-0 bottom-0 p-6">
+            <h3 class="font-display text-3xl">Pole Dance</h3>
+            <p class="mt-2 text-sm text-muted-foreground">Strength meets artistry. Confidence on every spin and climb.</p>
+            <a href="#schedule" class="mt-4 inline-flex items-center gap-1 text-xs uppercase tracking-[0.2em] text-pink transition group-hover:gap-2">See Schedule →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="border-y border-border bg-card/30">
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-6 md:py-32">
+      <div class="grid gap-12 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
+        <div class="lg:sticky lg:top-28 lg:self-start">
+          <p class="text-xs uppercase tracking-[0.25em] text-gold">This Week</p>
+          <h2 class="mt-3 font-display text-4xl sm:text-5xl md:text-6xl">
+            The <span class="text-gradient-pink">floor</span><br /> is open.
+          </h2>
+          <p class="mt-6 text-muted-foreground">
+            Drop in or pre-book. Levels run from absolute beginner through advanced. All packages include access to weekly social practica.
+          </p>
+          <a href="#contact" class="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-gradient-pink px-6 py-3 text-sm font-medium text-primary-foreground shadow-pink">Reserve a Spot</a>
+        </div>
+
+        <div class="overflow-hidden rounded-3xl border border-border bg-background/60">
+          <div class="grid grid-cols-7 text-center text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+            <div class="border-b border-r border-border py-3">Mon</div>
+            <div class="border-b border-r border-border py-3">Tue</div>
+            <div class="border-b border-r border-border py-3">Wed</div>
+            <div class="border-b border-r border-border py-3">Thu</div>
+            <div class="border-b border-r border-border py-3">Fri</div>
+            <div class="border-b border-r border-border py-3">Sat</div>
+            <div class="border-b border-border py-3">Sun</div>
+          </div>
+          <div class="grid grid-cols-7">
+            <div class="min-h-[260px] border-r border-border p-2 sm:p-3">
+              <div class="flex flex-col gap-2">
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">7:00 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Salsa L1</p></div>
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">8:30 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Bachata L2</p></div>
+              </div>
+            </div>
+            <div class="min-h-[260px] border-r border-border p-2 sm:p-3">
+              <div class="flex flex-col gap-2">
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">6:30 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Ballet Adult</p></div>
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">8:00 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Tango L1</p></div>
+              </div>
+            </div>
+            <div class="min-h-[260px] border-r border-border p-2 sm:p-3">
+              <div class="flex flex-col gap-2">
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">7:00 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Pole Beg.</p></div>
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">8:30 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Salsa L2</p></div>
+              </div>
+            </div>
+            <div class="min-h-[260px] border-r border-border p-2 sm:p-3">
+              <div class="flex flex-col gap-2">
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">7:00 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Bachata L1</p></div>
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">8:30 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Tango L2</p></div>
+              </div>
+            </div>
+            <div class="min-h-[260px] border-r border-border p-2 sm:p-3">
+              <div class="flex flex-col gap-2">
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">8:00 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Social Night</p></div>
+              </div>
+            </div>
+            <div class="min-h-[260px] border-r border-border p-2 sm:p-3">
+              <div class="flex flex-col gap-2">
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">11:00 AM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Kids Ballet</p></div>
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">3:00 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Pole Int.</p></div>
+              </div>
+            </div>
+            <div class="min-h-[260px] p-2 sm:p-3">
+              <div class="flex flex-col gap-2">
+                <div class="rounded-xl border border-border bg-card p-2 sm:p-3"><p class="text-[10px] font-medium uppercase tracking-wider text-gold">5:00 PM</p><p class="mt-1 truncate font-display text-sm sm:text-base">Open Practica</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DANCE ROYALTY -->
+  <section id="royalty" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute left-1/2 top-0 h-[600px] w-[1000px] -translate-x-1/2 rounded-full" style="background:rgba(212,175,55,0.1); filter:blur(140px);"></div>
+    </div>
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:px-6 md:py-36">
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="text-xs uppercase tracking-[0.3em] text-gold">— The Loyalty Program —</p>
+        <h2 class="mt-4 font-display text-5xl sm:text-6xl md:text-7xl">
+          <span class="font-serif-accent italic text-ivory">Dance</span>
+          <span class="text-gradient-gold">Royalty</span>
+        </h2>
+        <p class="mt-6 text-muted-foreground">
+          Every class, every social, every workshop earns you points toward exclusive perks — a quiet thank you for being part of our story.
+        </p>
+      </div>
+
+      <div class="mt-16 grid gap-6 md:grid-cols-3">
+        <div class="relative overflow-hidden rounded-3xl border-2 border-border bg-card p-8">
+          <p class="text-xs uppercase tracking-[0.25em] text-muted-foreground">Tier 1</p>
+          <h3 class="mt-3 font-display text-4xl">Debut</h3>
+          <p class="mt-1 font-serif-accent italic text-pink">0 – 499 pts</p>
+          <div class="hairline-gold my-6"></div>
+          <ul class="space-y-3 text-sm text-muted-foreground">
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pink"></span><span>Welcome class voucher</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pink"></span><span>Member-only socials</span></li>
+          </ul>
+        </div>
+
+        <div class="relative overflow-hidden rounded-3xl border-2 border-pink/50 bg-card p-8">
+          <p class="text-xs uppercase tracking-[0.25em] text-muted-foreground">Tier 2</p>
+          <h3 class="mt-3 font-display text-4xl">Étoile</h3>
+          <p class="mt-1 font-serif-accent italic text-pink">500 – 1,499 pts</p>
+          <div class="hairline-gold my-6"></div>
+          <ul class="space-y-3 text-sm text-muted-foreground">
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pink"></span><span>10% off workshops</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pink"></span><span>Priority booking</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pink"></span><span>Guest pass × 2</span></li>
+          </ul>
+        </div>
+
+        <div class="relative overflow-hidden rounded-3xl border-2 border-gold bg-card p-8 shadow-gold md:-translate-y-4">
+          <div class="absolute right-6 top-6 rounded-full bg-gradient-gold-pink px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-background">Elite</div>
+          <p class="text-xs uppercase tracking-[0.25em] text-muted-foreground">Tier 3</p>
+          <h3 class="mt-3 font-display text-4xl text-gradient-gold">Royalty</h3>
+          <p class="mt-1 font-serif-accent italic text-pink">1,500+ pts</p>
+          <div class="hairline-gold my-6"></div>
+          <ul class="space-y-3 text-sm text-muted-foreground">
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span>20% off all programs</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span>Complimentary private</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span>Gala invitation</span></li>
+            <li class="flex items-start gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"></span><span>Showcase priority</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="mx-auto max-w-7xl px-4 py-24 sm:px-6 md:py-32">
+    <div class="grid gap-10 lg:grid-cols-2">
+      <div class="relative overflow-hidden rounded-3xl border border-gold/40 min-h-[500px]">
+        <img src="assets/class-bachata.jpg" alt="Bachata night" loading="lazy" class="h-full w-full object-cover absolute inset-0" />
+        <div class="absolute inset-0" style="background:linear-gradient(to top right, #1C1C1C, rgba(28,28,28,0.4), transparent);"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-8 sm:p-10">
+          <p class="text-xs uppercase tracking-[0.3em] text-gold">Featured Event</p>
+          <h3 class="mt-3 font-display text-4xl sm:text-5xl">Midnight in Havana</h3>
+          <p class="mt-3 max-w-md text-muted-foreground">
+            A one-night Salsa & Bachata gala with live percussion, golden cocktails and our annual Dance Royalty showcase.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-4 text-sm">
+            <span class="rounded-full border border-pink/60 px-4 py-1.5 text-pink">Sat · 24 Aug · 8 PM</span>
+            <a href="#contact" class="font-medium text-gold underline-offset-4 hover:underline">Reserve seats →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <div class="group grid grid-cols-[auto_1fr_auto] items-center gap-6 rounded-2xl border border-border bg-card p-6 transition hover:border-gold/60">
+          <div class="text-center"><p class="font-display text-3xl text-gradient-pink">12</p><p class="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Jul</p></div>
+          <div class="min-w-0"><h4 class="font-display text-xl">Tango Practica</h4><p class="truncate text-sm text-muted-foreground">Free for Étoile+ members</p></div>
+          <span class="text-gold transition group-hover:translate-x-1">→</span>
+        </div>
+        <div class="group grid grid-cols-[auto_1fr_auto] items-center gap-6 rounded-2xl border border-border bg-card p-6 transition hover:border-gold/60">
+          <div class="text-center"><p class="font-display text-3xl text-gradient-pink">20</p><p class="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Jul</p></div>
+          <div class="min-w-0"><h4 class="font-display text-xl">Pole Showcase</h4><p class="truncate text-sm text-muted-foreground">Student performance night</p></div>
+          <span class="text-gold transition group-hover:translate-x-1">→</span>
+        </div>
+        <div class="group grid grid-cols-[auto_1fr_auto] items-center gap-6 rounded-2xl border border-border bg-card p-6 transition hover:border-gold/60">
+          <div class="text-center"><p class="font-display text-3xl text-gradient-pink">03</p><p class="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Aug</p></div>
+          <div class="min-w-0"><h4 class="font-display text-xl">Beginner Salsa Bootcamp</h4><p class="truncate text-sm text-muted-foreground">4-week intensive · new intake</p></div>
+          <span class="text-gold transition group-hover:translate-x-1">→</span>
+        </div>
+        <div class="group grid grid-cols-[auto_1fr_auto] items-center gap-6 rounded-2xl border border-border bg-card p-6 transition hover:border-gold/60">
+          <div class="text-center"><p class="font-display text-3xl text-gradient-pink">17</p><p class="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Aug</p></div>
+          <div class="min-w-0"><h4 class="font-display text-xl">Ballet Open Class</h4><p class="truncate text-sm text-muted-foreground">All adult levels welcome</p></div>
+          <span class="text-gold transition group-hover:translate-x-1">→</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="border-t border-border" style="background:linear-gradient(to bottom, rgba(38,38,37,0.3), #1C1C1C);">
+    <div class="mx-auto max-w-5xl px-4 py-24 text-center sm:px-6 md:py-36">
+      <p class="text-xs uppercase tracking-[0.3em] text-gold">Your first step</p>
+      <h2 class="mt-4 font-display text-5xl sm:text-6xl md:text-7xl">
+        Step onto <span class="font-serif-accent italic text-gradient-pink">the floor.</span>
+      </h2>
+      <p class="mx-auto mt-6 max-w-xl text-muted-foreground">
+        Book a trial class for just the price of a coffee. No experience, no partner, no pressure — just music and the courage to move.
+      </p>
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
+        <a href="mailto:hello@singhawon.com" class="rounded-full bg-gradient-pink px-8 py-4 text-sm font-medium text-primary-foreground shadow-pink">Book a Trial Class</a>
+        <a href="tel:+6500000000" class="rounded-full border border-gold/60 px-8 py-4 text-sm font-medium text-gold transition hover:bg-gold hover:text-gold-foreground">Call the Studio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-border">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div>
+        <p class="font-display text-2xl">Singha<span class="text-gradient-pink">Won</span></p>
+        <p class="mt-3 max-w-xs text-sm text-muted-foreground">A world dance studio in Singapore. Established 2006. Dancing toward our third decade.</p>
+      </div>
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-gold">Visit</p>
+        <p class="mt-3 text-sm text-muted-foreground">Studio Address<br />Singapore</p>
+      </div>
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-gold">Contact</p>
+        <p class="mt-3 text-sm text-muted-foreground">hello@singhawon.com<br />+65 1234 56789</p>
+      </div>
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-gold">Follow</p>
+        <p class="mt-3 text-sm text-muted-foreground">Instagram · Facebook · TikTok · YouTube</p>
+      </div>
+    </div>
+    <div class="border-t border-border py-6 text-center text-xs text-muted-foreground">
+      © <span id="year"></span> Singha Won Dance Studio.
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
